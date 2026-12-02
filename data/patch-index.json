@@ -2,6 +2,13 @@
  "_comment": "The Patch Index table, and the source of every patch block's date and EA link. Verified field by field against EA's own page - never write a date here from memory. scripts/render_patches.py generates the table and the expandable full-patch view from this file.",
  "patches": [
   {
+   "version": "2.1.2.5",
+   "posted": "Nov 25, 2026",
+   "live": "Nov 26, 2026",
+   "headline": "Quality-of-Life patch (Supply Pouch, bot ladder climbing, crash fixes)",
+   "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-5"
+  },
+  {
    "version": "2.1.2.0",
    "posted": "Nov 9, 2026",
    "live": "Nov 10, 2026",
