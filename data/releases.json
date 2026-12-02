@@ -318,6 +318,21 @@
         {"name": "Battlefield 6 x Dead Space: Convergence Event", "kind": "Event", "_note": "EA: “From October 20 through November 7”. Time-limited. Its rewards are cosmetic. No page."},
         {"name": "Marker Incursion", "kind": "Mode", "_note": "Part of the Convergence Event: “a new 16-player PvE experience” in “Battlefield 6 and REDSEC”, with the Pulse Rifle Battle Pickup. Time-limited. No page."}
       ]
+    },
+    {
+      "version": "2.1.2.0",
+      "name": "Casino Heist",
+      "season": 5,
+      "live": "Nov 10, 2026",
+      "_note": "Season 5 phase 2. As with 2.1.1.0, no roadmap art is in the repo, so names and kinds are read off the NEW CONTENT section of EA's 2.1.2.0 page (cached at data/patch-source/2.1.2.0.html). The update name is EA's own: the intro reads “Battlefield 6 Game Update 2.1.2.0, Casino Heist, brings …”, which names the update rather than only the event inside it. EA's page gives 09:00 UTC for the download and 12:00 UTC for seasonal content on Tuesday, November 10. Recorded Dec 2, 2026. None of these has a page yet, so none carries a slug. The New Attachments list is not recorded here: it adds existing attachments to more weapons, and EA does not say which, if any, are new to the game.",
+      "added": [
+        {"name": "European Casino", "kind": "Map", "_note": "EA's heading is “New Map: European Casino”; the body calls it “the European”. EA: “European Casino map & certain content not available in REDSEC.”"},
+        {"name": "Casino Heist", "kind": "Event", "_note": "EA: Conquest and Escalation, with contracts that earn DOUGH, “a new limited-time currency”. No end date on the page. No page."},
+        {"name": "NSW4", "kind": "Carbine", "_note": "EA's heading is “New Weapon: NSW4 Carbine”: “a highly modular, short-range carbine” with “default subsonic ammo”."},
+        {"name": "ADS-17 6GHz", "kind": "Gadget", "_note": "EA's heading is “New Gadget: ADS-17 6GHz”; the body calls it “the Signal Jammer” and “a recon’s secret weapon”. Which class carries it is not recorded."},
+        {"name": "M142 MRAS", "kind": "Vehicle", "_note": "EA: “Mobile Rocket Artillery System”, “a lightweight rocket launcher vehicle”. The in-game class name, which a vehicle page would lead with, is not recorded."},
+        {"name": "Seasonal Leaderboards", "kind": "Feature", "_note": "EA calls it “the newly introduced Leaderboard system”, seasonal “from Season 5 onward”. The 2.1.1.0 block above already lists Multiplayer Leaderboards, named once in that page's intro; both are recorded rather than chosen between."}
+      ]
     }
   ],
   "_removed_comment": "Availability observations: content that was live and is not any more, and content that came back. Kept separate from 'releases' because none of this has a version: EA has published no changelog line for any of it, so the only source is an in-game screen read on a given date. Each block records what was seen, when, and where; build_pages.py turns it into an Availability row using the literal 'value' string, so nothing is assembled or inferred at render time. The row is labelled 'Removed' unless the block sets its own 'label' — needed because content returns, and 'Removed' would then state the opposite of what was seen. Blocks are read in file order, so a later observation of the same slug supersedes an earlier one. An entry here does NOT delete the item's page. The patch history stays and the row is what stops the page implying the content is still playable. See docs/adr/0007.",

@@ -2,6 +2,13 @@
  "_comment": "The Patch Index table, and the source of every patch block's date and EA link. Verified field by field against EA's own page - never write a date here from memory. scripts/render_patches.py generates the table and the expandable full-patch view from this file.",
  "patches": [
   {
+   "version": "2.1.2.0",
+   "posted": "Nov 9, 2026",
+   "live": "Nov 10, 2026",
+   "headline": "Season 5: Casino Heist (European Casino, NSW4 Carbine, M142 MRAS)",
+   "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-0"
+  },
+  {
    "version": "2.1.1.0",
    "posted": "Oct 12, 2026",
    "live": "Oct 13, 2026",

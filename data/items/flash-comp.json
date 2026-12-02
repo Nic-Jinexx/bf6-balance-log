@@ -6,8 +6,10 @@
   "subcategory": "muzzles",
   "order": 2,
   "aliases": [
-    "flash comp"
+    "flash comp",
+    "flash compensator"
   ],
+  "_alias_note": "\"Flash Compensator\" is EA's spelling in the 2.1.2.0 notes; the in-game tile is \"Flash Comp\", abbreviated the same way as \"Linear Comp\". Identified by name and by the tile's description (flash suppression plus recoil reduction), not by a capture of the ES 5.7 or SV-98 muzzle slot.",
   "description": {
     "text": "Limits the intensity of muzzle flashes and fully hides in-world spotting while firing. Reduces recoil buildup and improves recoil recovery.",
     "attribution": "In-game description"

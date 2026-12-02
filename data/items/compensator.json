@@ -8,6 +8,10 @@
   "aliases": [
     "compensator"
   ],
+  "tag_deny": [
+    "flash compensator"
+  ],
+  "_tag_deny_note": "2.1.2.0 writes \"Flash Compensator\" twice (the ES 5.7 addition and the SV-98 muzzle shuffle), and the bare alias matched both. That is a different attachment: the Flash Comp tile, which carries the alias instead.",
   "description": {
     "text": "Reduces recoil buildup and improves recoil recovery.",
     "attribution": "In-game description"
